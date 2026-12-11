@@ -24,7 +24,18 @@ hs_err_pid*
 replay_pid*
 
 # IDE files
-.idea
+.idea/
 
-# python virutal environment
-.venv
+# environment
+.env
+.venv/
+
+# cache
+__pycache__/
+.ruff_cache/
+
+# notebook checkpoints
+.ipynb_checkpoints/
+
+# Data
+data/
