@@ -27,6 +27,13 @@ packages = ["src/voltwatch"]
 
 [tool.ruff]
 line-length = 100
+src = ["src"]
+
+[tool.ruff.lint]
+select = ["E", "F", "I"]
+
+[tool.ruff.lint.isort]
+known-first-party = ["voltwatch"]
 
 [tool.pytest.ini_options]
 testpaths = ["tests"]
